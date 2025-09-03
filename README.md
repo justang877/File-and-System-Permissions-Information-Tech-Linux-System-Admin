@@ -10,6 +10,8 @@ readme3.txt
 readme4.txt
 party-invitations.txt
 secret-handshake.txt
+
+
 Step 2: Set file permissions
 Use a combination of file permission settings and file ownership settings to change the file permissions and ownership according to the table below.
 
